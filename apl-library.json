@@ -1,0 +1,20 @@
+{
+  "name": "aie2e",
+  "package": "aie2e",
+  "version": "1.0.0",
+  "title": "مكتبة aie2e للغة APL",
+  "description": "مكتبة aie2e للغة APL. كلمات عربية للغة APL تلف حزمة aie2e.",
+  "entry": "aie2e_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "aie2e"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "aie2e"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-aie2e"
+}
