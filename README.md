@@ -1,3 +1,5 @@
+Last updated: 2026-12-28
+
 # مكتبة aie2e للغة APL
 
 مكتبة aie2e للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `aie2e`.
